@@ -6,6 +6,9 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Control_Tower-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Runtime](https://img.shields.io/badge/AI_Runtime-Governance-12232E?style=for-the-badge)](#)
 
+> [!NOTE]
+> **Archived** early prototype (March 2026), continued in [agent-control-plane](https://github.com/danieloza/agent-control-plane), then [AGIP](https://github.com/danieloza/agentic-governance-intelligence-platform). See the [lineage](https://github.com/danieloza/agentic-governance-intelligence-platform#lineage).
+
 ## Overview
 
 Everyone wants AI agents in production. Very few teams have a control layer for what those agents are allowed to do.
